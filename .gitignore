@@ -1,0 +1,21 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Vercel and Node
+.vercel/
+node_modules/
+
+# Backups and iPod logs you download while using the app (they hold your data)
+fitness-backup-*.json
+ipod-logs/
+
+# OS and editor clutter
+.DS_Store
+._*
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+tmp/

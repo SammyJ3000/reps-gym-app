@@ -1,0 +1,18 @@
+{
+  "name": "reps-gym-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reps: a gym log you own. One static page plus two optional serverless functions (online backup and the iPod inbox). No build step.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node scripts/test_inbox_api.mjs",
+    "check:ipod": "sh scripts/check_gym_lua.sh",
+    "check:plan": "python3 scripts/validate_plan_csv.py examples/starter-programme.csv",
+    "ipod:sync": "node scripts/ipod_sync.mjs",
+    "ipod:logs": "node scripts/ipod_logs_up.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.8.2"
+  }
+}

@@ -1,0 +1,9 @@
+# Only the app goes live: index.html, manifest.webmanifest, fonts/, icons/, api/, package.json.
+ipod
+scripts
+examples
+docs
+README.md
+CLAUDE.md
+LICENSE
+.env*
